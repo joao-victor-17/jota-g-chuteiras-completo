@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuperação de senha – JotaG Chuteiras</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header class="com-logo">
+    <div class="container-jotag header-inner">
+      <a href="../index.html" class="marca-link">
+        <img id="logo" src="../assets/Logo_jotag.png" alt="Logo JotaG Chuteiras">
+        <div class="marca-texto">
+          <h1>JotaG Chuteiras</h1>
+          <span class="marca-sub">Recuperação de Senha</span>
+        </div>
+      </a>
+      <nav class="links" aria-label="Menu">
+        <a class="btn-header-link" href="../index.html">Página inicial</a>
+        <a class="btn-header-cta" href="../login/login.html">Voltar para o login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="menu">
+    <article class="cartao">
+      <figure style="margin:0"><img src="../assets/Logo_jotag.png" width="130" height="130" alt="Logo JotaG Chuteiras"></figure>
+      <h2>Recuperar acesso</h2>
+      <p>Insira seu e-mail cadastrado abaixo para receber as instruções de redefinição de senha.</p>
+    </article>
+
+    <form id="formRecuperar">
+      <label for="e-mail">E-mail cadastrado:</label>
+      <input type="email" id="e-mail" required placeholder="seuemail@exemplo.com" maxlength="60" autocomplete="email">
+      <div id="recuperarFeedback" aria-live="polite"></div>
+      <button class="botaodois" type="submit">Enviar código de acesso</button>
+    </form>
+  </main>
+
+  <footer>
+    <div class="footer-copy">&copy; 2026 JotaG Chuteiras. Todos os direitos reservados.</div>
+  </footer>
+
+  <script>
+    document.getElementById('formRecuperar').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('e-mail').value.trim();
+      const box = document.getElementById('recuperarFeedback');
+      box.className = 'feedback-msg sucesso';
+      box.textContent = `Se o e-mail ${email} estiver cadastrado, enviamos um link de redefinição.`;
+    });
+  </script>
+</body>
+
+</html>

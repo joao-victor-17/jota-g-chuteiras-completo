@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login – JotaG Chuteiras</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <header class="com-logo">
+    <div class="container-jotag header-inner">
+      <a href="../index.html" class="marca-link">
+        <img id="logo" src="../assets/Logo_jotag.png" alt="Logo JotaG Chuteiras">
+        <div class="marca-texto">
+          <h1>JotaG Chuteiras</h1>
+          <span class="marca-sub">Área do Cliente</span>
+        </div>
+      </a>
+      <nav id="menu" class="links" aria-label="Menu">
+        <a class="btn-header-link" href="../index.html">Voltar para a loja</a>
+        <a class="btn-header-cta" href="../Cadastro/cadastro.html">Cadastrar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="login-grid">
+      <section class="centro">
+        <h2>Entrar na sua conta</h2>
+        <form id="formLogin" onsubmit="validarLogin(); return false;">
+          <label for="inputLogin">E-mail:</label>
+          <input type="email" id="inputLogin" name="email" required placeholder="seuemail@exemplo.com" maxlength="60"
+            autocomplete="email">
+
+          <label for="inputSenha">Senha:</label>
+          <input type="password" id="inputSenha" name="senha" required placeholder="Digite sua senha" maxlength="30"
+            minlength="8" autocomplete="current-password">
+
+          <p><a class="urso" href="../EsqueciAsenha/EsqueciAsenha.html">Esqueceu sua senha?</a></p>
+
+          <div id="loginFeedback" aria-live="polite"></div>
+
+          <button class="botao escuro" type="submit">Entrar</button>
+        </form>
+      </section>
+
+      <article class="cartao">
+        <img src="../assets/Logo_jotag.png" width="130" height="130" alt="Logo JotaG Chuteiras">
+        <h2>Não possui uma conta?</h2>
+        <p>Cadastre-se gratuitamente para acompanhar pedidos, salvar seus dados de entrega e aproveitar ofertas exclusivas da JotaG Chuteiras.</p>
+        <p><a class="botao" href="../Cadastro/cadastro.html">Criar conta agora</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-copy">&copy; 2026 JotaG Chuteiras. Todos os direitos reservados.</div>
+  </footer>
+  <script src="login.js"></script>
+</body>
+
+</html>

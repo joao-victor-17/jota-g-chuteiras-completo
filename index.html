@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JotaG Chuteiras — Loja especializada em chuteiras de Campo, Society e Futsal das melhores marcas com os melhores preços do Brasil.">
+  <title>JotaG Chuteiras | Performance em Cada Lance</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Barra de avisos promocionais -->
+  <div class="topo-aviso">
+    <div class="container-jotag topo-aviso-inner">
+      <span><i class="bi bi-truck me-1"></i><strong>Frete grátis</strong> acima de R$ 299,90</span>
+      <span class="separador" aria-hidden="true">•</span>
+      <span><i class="bi bi-lightning-charge-fill me-1"></i><strong>5% OFF</strong> no Pix</span>
+      <span class="separador" aria-hidden="true">•</span>
+      <span><i class="bi bi-credit-card me-1"></i>Até <strong>10x sem juros</strong></span>
+    </div>
+  </div>
+
+  <!-- Cabeçalho principal -->
+  <header class="com-logo sticky-top">
+    <div class="container-jotag header-inner">
+      <a href="#topo" class="marca-link" aria-label="JotaG Chuteiras - Início">
+        <img id="logo" src="./assets/Logo_jotag.png" alt="Logo JotaG Chuteiras">
+        <div class="marca-texto">
+          <h1>JotaG Chuteiras</h1>
+          <span class="marca-sub">Performance em cada lance</span>
+        </div>
+      </a>
+
+      <form class="busca-form" role="search" onsubmit="return false;">
+        <label for="buscaProduto" class="visually-hidden">Buscar chuteiras</label>
+        <div class="input-group">
+          <span class="input-group-text busca-icone"><i class="bi bi-search"></i></span>
+          <input type="search" id="buscaProduto" class="form-control busca-input"
+            placeholder="Buscar modelo, marca ou piso (ex: Mercurial, Futsal)...">
+        </div>
+      </form>
+
+      <nav id="menu" class="links" aria-label="Menu principal">
+        <div class="dropdown">
+          <button class="btn btn-dark dropdown-toggle btn-nav" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Marcas
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end" id="menuMarcas">
+            <li><button class="dropdown-item" type="button" data-brand-filter="Nike">Nike</button></li>
+            <li><button class="dropdown-item" type="button" data-brand-filter="Adidas">Adidas</button></li>
+            <li><button class="dropdown-item" type="button" data-brand-filter="Puma">Puma</button></li>
+            <li><button class="dropdown-item" type="button" data-brand-filter="Mizuno">Mizuno</button></li>
+            <li><button class="dropdown-item" type="button" data-brand-filter="Umbro">Umbro</button></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#guia-tamanhos">Tabela de tamanhos</a></li>
+            <li><a class="dropdown-item" href="#duvidas">Dúvidas frequentes</a></li>
+          </ul>
+        </div>
+
+        <button class="btn btn-dark btn-nav btn-abrir-carrinho" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#carrinhoOffcanvas" aria-controls="carrinhoOffcanvas" aria-label="Abrir carrinho">
+          <i class="bi bi-bag-fill me-1"></i>
+          <span>Carrinho</span>
+          <span class="badge rounded-pill badge-carrinho" id="carrinhoBadge">0</span>
+        </button>
+
+        <div id="authLinks" class="auth-links">
+          <a class="btn-header-link" href="./login/login.html">Entrar</a>
+          <a class="btn-header-cta" href="./Cadastro/cadastro.html">Cadastrar</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero vitrine -->
+    <section id="one" class="hero-vitrine" aria-label="Destaques JotaG Chuteiras">
+      <div class="hero-grid">
+        <div class="hero-texto">
+          <span class="hero-selo"><i class="bi bi-trophy-fill me-1"></i> Coleção Oficial 2026</span>
+          <h2>Domine o jogo com a chuteira certa</h2>
+          <p class="four">Modelos originais para Campo, Society e Futsal das maiores marcas mundiais, com entrega rápida e garantia de troca.</p>
+          <div class="hero-acoes">
+            <a href="#catalogo" class="btn btn-warning fw-bold px-4 py-2">Ver catálogo completo</a>
+            <a href="#guia-tamanhos" class="btn btn-outline-warning fw-semibold px-4 py-2">Guia de tamanhos</a>
+          </div>
+          <div class="hero-metricas">
+            <div><strong id="metricaModelos">13</strong><span>Modelos em estoque</span></div>
+            <div><strong>5</strong><span>Marcas oficiais</span></div>
+            <div><strong>30 dias</strong><span>1ª troca grátis</span></div>
+          </div>
+        </div>
+
+        <div class="hero-carrossel-wrap">
+          <div id="destaques" class="carousel slide carousel-dark" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#destaques" data-bs-slide-to="0" class="active" aria-current="true"
+                aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#destaques" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#destaques" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              <button type="button" data-bs-target="#destaques" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="slide-palco">
+                  <span class="slide-tag">Campo • FG</span>
+                  <img src="./assets/zoom16.jpg" alt="Chuteira Nike Mercurial Zoom Vapor 16">
+                  <div class="slide-info">
+                    <h5>Nike Mercurial Zoom Vapor 16</h5>
+                    <p>Velocidade máxima com unidade Air Zoom • <strong>R$ 699,90</strong></p>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="slide-palco">
+                  <span class="slide-tag">Campo • FG</span>
+                  <img src="./assets/predator-elite.jpg" alt="Chuteira Adidas Predator Elite FG">
+                  <div class="slide-info">
+                    <h5>Adidas Predator Elite FG</h5>
+                    <p>Precisão cirúrgica com tecnologia Strikeskin • <strong>R$ 749,90</strong></p>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="slide-palco">
+                  <span class="slide-tag">Campo • Couro Japan</span>
+                  <img src="./assets/morelia-neo4.jpg" alt="Chuteira Mizuno Morelia Neo IV Beta Japan">
+                  <div class="slide-info">
+                    <h5>Mizuno Morelia Neo IV Beta</h5>
+                    <p>Toque artesanal em couro premium • <strong>R$ 899,90</strong></p>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="slide-palco">
+                  <span class="slide-tag">Futsal • IN</span>
+                  <img src="./assets/umbro-pro5-futsal.webp" alt="Chuteira Umbro Pro 5 Bump Futsal">
+                  <div class="slide-info">
+                    <h5>Umbro Pro 5 Bump Futsal</h5>
+                    <p>Amortecimento BUMP e tração de quadra • <strong>R$ 379,90</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#destaques" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#destaques" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Próximo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de benefícios -->
+    <section class="beneficios" aria-label="Vantagens da loja">
+      <div class="beneficio-card">
+        <i class="bi bi-truck"></i>
+        <div>
+          <h3>Frete Grátis</h3>
+          <p>Pedidos acima de R$ 299,90 para todo o Brasil</p>
+        </div>
+      </div>
+      <div class="beneficio-card">
+        <i class="bi bi-qr-code"></i>
+        <div>
+          <h3>5% OFF no Pix</h3>
+          <p>Desconto imediato na confirmação do pagamento</p>
+        </div>
+      </div>
+      <div class="beneficio-card">
+        <i class="bi bi-credit-card-2-front"></i>
+        <div>
+          <h3>10x sem Juros</h3>
+          <p>Parcele sua chuteira no cartão sem acréscimos</p>
+        </div>
+      </div>
+      <div class="beneficio-card">
+        <i class="bi bi-arrow-repeat"></i>
+        <div>
+          <h3>1ª Troca Grátis</h3>
+          <p>Até 30 dias para trocar se o tamanho não servir</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo e filtros -->
+    <section id="catalogo" class="catalogo-secao" aria-label="Catálogo de chuteiras">
+      <div class="catalogo-cabecalho">
+        <div>
+          <h2>Catálogo de Chuteiras</h2>
+          <p class="catalogo-sub" id="contagemProdutos">Carregando modelos...</p>
+        </div>
+
+        <div class="filtros-direita">
+          <select id="filtroMarca" class="form-select filtro-select" aria-label="Filtrar por marca">
+            <option value="todas">Todas as marcas</option>
+            <option value="Nike">Nike</option>
+            <option value="Adidas">Adidas</option>
+            <option value="Puma">Puma</option>
+            <option value="Mizuno">Mizuno</option>
+            <option value="Umbro">Umbro</option>
+          </select>
+
+          <select id="ordenacao" class="form-select filtro-select" aria-label="Ordenar produtos">
+            <option value="destaque">Mais relevantes</option>
+            <option value="menor-preco">Menor preço</option>
+            <option value="maior-preco">Maior preço</option>
+            <option value="nome">Nome (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="categorias-pills" role="tablist" aria-label="Filtrar por tipo de piso">
+        <button class="pill-cat active" type="button" data-cat="todas">Todos os pisos</button>
+        <button class="pill-cat" type="button" data-cat="Campo">Campo (FG)</button>
+        <button class="pill-cat" type="button" data-cat="Society">Society (TF)</button>
+        <button class="pill-cat" type="button" data-cat="Futsal">Futsal (IN)</button>
+      </div>
+
+      <div id="content" class="produtos"></div>
+    </section>
+
+    <!-- Guia de tamanhos -->
+    <section id="guia-tamanhos" class="secao-painel">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+          <h2 class="mb-1">Guia de Tamanhos</h2>
+          <p class="mb-0 text-light opacity-75">Meça seu pé do calcanhar ao dedão para escolher a numeração ideal.</p>
+        </div>
+        <button class="btn btn-warning fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#tamanhos"
+          aria-expanded="true" aria-controls="tamanhos">
+          <i class="bi bi-rulers me-1"></i> Mostrar / ocultar tabela
+        </button>
+      </div>
+
+      <div class="collapse show mt-3" id="tamanhos">
+        <div class="table-responsive">
+          <table class="table table-dark table-striped table-hover align-middle mb-0 tabela-jotag">
+            <thead>
+              <tr>
+                <th>BR</th>
+                <th>US</th>
+                <th>EU</th>
+                <th>Comprimento do pé</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>37</td><td>6</td><td>38,5</td><td>24,0 cm</td></tr>
+              <tr><td>38</td><td>7</td><td>40</td><td>24,5 cm</td></tr>
+              <tr><td>39</td><td>7,5</td><td>40,5</td><td>25,5 cm</td></tr>
+              <tr><td>40</td><td>8,5</td><td>42</td><td>26,0 cm</td></tr>
+              <tr><td>41</td><td>9</td><td>42,5</td><td>26,5 cm</td></tr>
+              <tr><td>42</td><td>10</td><td>44</td><td>27,5 cm</td></tr>
+              <tr><td>43</td><td>11</td><td>45</td><td>28,5 cm</td></tr>
+              <tr><td>44</td><td>12</td><td>46</td><td>29,5 cm</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dúvidas frequentes -->
+    <section id="duvidas" class="secao-painel">
+      <h2>Dúvidas Frequentes</h2>
+      <div class="accordion accordion-jotag" id="faq">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1"
+              aria-expanded="true" aria-controls="q1">
+              Qual o prazo de entrega?
+            </button>
+          </h3>
+          <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+            <div class="accordion-body">De 2 a 7 dias úteis dependendo da sua região, com envio rastreado em tempo real. Compras acima de R$ 299,90 contam com frete grátis.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2"
+              aria-expanded="false" aria-controls="q2">
+              Posso trocar se o tamanho não servir?
+            </button>
+          </h3>
+          <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+            <div class="accordion-body">Sim! A primeira troca é totalmente grátis em até 30 dias após o recebimento, desde que a chuteira esteja sem sinais de uso em campo ou quadra.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3"
+              aria-expanded="false" aria-controls="q3">
+              Qual a diferença entre Campo (FG), Society (TF) e Futsal (IN)?
+            </button>
+          </h3>
+          <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq">
+            <div class="accordion-body"><strong>Campo (FG):</strong> travas maiores para gramado natural. <strong>Society (TF):</strong> micro-travas em borracha para grama sintética. <strong>Futsal (IN):</strong> solado liso e antiderrapante para quadras indoor sem marcar o piso.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4"
+              aria-expanded="false" aria-controls="q4">
+              Quais as formas de pagamento?
+            </button>
+          </h3>
+          <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq">
+            <div class="accordion-body">Aceitamos cartão de crédito em até 10x sem juros, boleto bancário e Pix com 5% de desconto imediato.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de detalhes do produto -->
+  <div class="modal fade" id="produtoModal" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-jotag">
+        <div class="modal-header">
+          <div>
+            <span class="badge badge-marca-modal mb-1" id="modalMarcaCat"></span>
+            <h2 class="modal-title fs-4 mb-0" id="modalTitulo">Detalhes do Produto</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+              <div class="modal-foto-wrap">
+                <img id="modalImagem" src="" alt="">
+              </div>
+            </div>
+            <div class="col-md-6 d-flex flex-column gap-3">
+              <p id="modalDescricao" class="mb-0"></p>
+              <ul id="modalDestaques" class="lista-specs mb-0"></ul>
+              <div>
+                <div class="modal-preco-box">
+                  <span class="preco-antigo d-none" id="modalPrecoAntigo"></span>
+                  <span class="preco-atual" id="modalPreco"></span>
+                </div>
+                <small class="text-warning d-block" id="modalPix"></small>
+                <small class="opacity-75 d-block" id="modalParcelas"></small>
+              </div>
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="fw-semibold small">Escolha o tamanho (BR):</span>
+                  <a href="#guia-tamanhos" class="small" data-bs-dismiss="modal">Ver guia</a>
+                </div>
+                <div id="modalTamanhos" class="grade-tamanhos"></div>
+              </div>
+              <div class="d-grid gap-2 mt-2">
+                <button type="button" class="btn btn-warning fw-bold py-2" id="modalAddCarrinho">
+                  <i class="bi bi-bag-plus-fill me-1"></i> Adicionar ao carrinho
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrinho lateral (Offcanvas) -->
+  <div class="offcanvas offcanvas-end offcanvas-jotag" tabindex="-1" id="carrinhoOffcanvas"
+    aria-labelledby="carrinhoLabel">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title fs-5 mb-0" id="carrinhoLabel">
+        <i class="bi bi-bag-fill me-2 text-warning"></i>Seu Carrinho
+      </h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="freteStatus" class="frete-status mb-3"></div>
+      <div id="carrinhoItens" class="carrinho-lista flex-grow-1"></div>
+
+      <div id="carrinhoResumo" class="carrinho-resumo pt-3 mt-3 border-top border-secondary d-none">
+        <div class="d-flex justify-content-between mb-1">
+          <span>Subtotal</span>
+          <strong id="carrinhoSubtotal">R$ 0,00</strong>
+        </div>
+        <div class="d-flex justify-content-between mb-1">
+          <span>Frete</span>
+          <strong id="carrinhoFrete">—</strong>
+        </div>
+        <div class="d-flex justify-content-between fs-5 mt-2 mb-1">
+          <span>Total no cartão</span>
+          <strong class="text-warning" id="carrinhoTotal">R$ 0,00</strong>
+        </div>
+        <div class="d-flex justify-content-between small text-warning mb-3">
+          <span>À vista no Pix (5% OFF)</span>
+          <strong id="carrinhoPix">R$ 0,00</strong>
+        </div>
+        <div class="d-grid gap-2">
+          <button type="button" class="btn btn-warning fw-bold py-2" id="btnFinalizarCompra">
+            Finalizar pedido
+          </button>
+          <button type="button" class="btn btn-outline-light btn-sm" id="btnLimparCarrinho">
+            Esvaziar carrinho
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notificações Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container-jotag footer-grid">
+      <div class="footer-marca">
+        <img src="./assets/Logo_jotag.png" alt="Logo JotaG Chuteiras" class="footer-logo">
+        <p>Sua loja especialista em chuteiras de Campo, Society e Futsal. Qualidade original e envio rápido para todo o Brasil.</p>
+      </div>
+
+      <div>
+        <h4>Categorias</h4>
+        <ul class="footer-links">
+          <li><a href="#catalogo" data-footer-cat="Campo">Chuteiras de Campo</a></li>
+          <li><a href="#catalogo" data-footer-cat="Society">Chuteiras Society</a></li>
+          <li><a href="#catalogo" data-footer-cat="Futsal">Chuteiras Futsal</a></li>
+          <li><a href="#guia-tamanhos">Tabela de tamanhos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Minha Conta</h4>
+        <ul class="footer-links">
+          <li><a href="./login/login.html">Entrar</a></li>
+          <li><a href="./Cadastro/cadastro.html">Criar conta</a></li>
+          <li><a href="./EsqueciAsenha/EsqueciAsenha.html">Recuperar senha</a></li>
+          <li><a href="#duvidas">Dúvidas frequentes</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Pagamento &amp; Segurança</h4>
+        <div class="selos-pagamento">
+          <span>Pix (5% OFF)</span>
+          <span>Cartão 10x</span>
+          <span>Boleto</span>
+          <span>1ª Troca Grátis</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copy">
+      &copy; 2026 JotaG Chuteiras. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
